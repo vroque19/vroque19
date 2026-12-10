@@ -3,7 +3,7 @@ name: Waka Readme
 on:
   schedule:
     # Runs every 30 minutes
-    - cron: '30 * * * *'
+    - cron: '0 0 */3 * *'
   workflow_dispatch:
 jobs:
   update-readme:
